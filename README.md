@@ -1,99 +1,102 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Sabir%20Boukhel&fontSize=42&fontColor=00D4AA&animation=fadeIn&fontAlignY=40" alt="Sabir Boukhel profile header" />
-</p>
+<div align="center">
 
-<hr />
+  <h1>Sabir Boukhelyf</h1>
+  <p><strong>Developer · Problem Solver · Continuous Learner</strong></p>
+  <p>Exploring software through programming, practical experiments, and problem solving.</p>
 
-<h2 align="center">👋 About Me</h2>
+  <p>
+    <a href="https://github.com/sboukhel">
+      <img src="https://img.shields.io/badge/GitHub-Profile-171B2D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+    </a>
+    <a href="https://ma.linkedin.com/in/sboukhel">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
+    </a>
+  </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/🎓_Age-20_years_old-2563EB?style=for-the-badge&labelColor=0f172a" alt="Age" />
-  <img src="https://img.shields.io/badge/🏫_School-1337-2563EB?style=for-the-badge&labelColor=0f172a" alt="School" />
-</p>
+  <img src="https://komarev.com/ghpvc/?username=sboukhel&style=flat-square&color=627EEA&label=PROFILE+VIEWS" alt="Profile views" />
+</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/💡_Focus-Software_Engineering-00D4AA?style=for-the-badge&labelColor=0f172a" alt="Focus" />
-</p>
+---
 
-<p align="center">
-  I’m a computer science student at 42 School and a passionate C developer. I focus on systems programming, problem solving, and building efficient software from the ground up.
-</p>
+## About
 
-<hr />
+I'm building a broad foundation in software development by learning through code, experimentation, and practical problem solving. My public work currently spans **C, C++, Python, and Shell**, alongside programming exercises, algorithmic practice, and Linux-based development.
 
-<h2 align="center">💻 Languages</h2>
+I am keeping my direction open while exploring different areas of software and strengthening the fundamentals behind them. I value clear reasoning, consistent practice, readable code, and documenting what I learn.
+
+## Coding practice
+
+<div align="center">
+  <a href="https://leetcode.com/">
+    <img src="https://img.shields.io/badge/LeetCode-Problem_Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://www.hackerrank.com/certificates/26f9a4f25714">
+    <img src="https://img.shields.io/badge/HackerRank-Certificate-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank certificate" />
+  </a>
+</div>
+
+I use coding challenges as a way to practise problem decomposition, algorithmic thinking, and implementation across different languages.
+
+## Technologies & tools
 
 <p align="center">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
-</p>
-
-<hr />
-
-<h2 align="center">🛠️ Tools</h2>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white" alt="Vim" />
 </p>
 
-<hr />
+<details>
+  <summary><strong>What I practise</strong></summary>
+  <br />
 
-<h2 align="center">📊 GitHub Statistics</h2>
+  - Programming fundamentals and language features.
+  - Algorithms, data structures, and coding challenges.
+  - Memory handling, strings, pointers, and linked lists.
+  - Command-line workflows, compilation, and debugging.
+  - Writing, testing, and documenting small software projects.
+</details>
 
-<p align="center">
-  <a href="https://github.com/SoufianoDev/gh-profile-stats"><img src="https://gh-profile-stats.netlify.app/api/card?username=sboukhel&theme=tokyonight" alt="GitHub statistics" width="49%" /></a>
-  <a href="https://github.com/SoufianoDev/gh-profile-stats"><img src="https://gh-profile-stats.netlify.app/api/langs?username=sboukhel&theme=tokyonight&layout=grid" alt="Top languages" width="49%" /></a>
-</p>
+<details>
+  <summary><strong>How I learn</strong></summary>
+  <br />
 
-<hr />
+  1. Break a problem into smaller parts and understand the requirements.
+  2. Implement a solution and test it with different inputs.
+  3. Review edge cases, errors, and code quality.
+  4. Record what I learned and revisit weak points.
 
-<h2 align="center">🧩 Problem Solving</h2>
+  I prefer practical understanding over collecting technology labels.
+</details>
 
-<p align="center">
-  <a href="https://www.hackerrank.com/profile/sboukhel">
-    <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank profile" />
-  </a>
-  <a href="https://leetcode.com/u/certus-sec/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FE7A27?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode profile" />
-  </a>
-  <a href="https://www.codingame.com/profile/15154fd14dc0d73311cf5c4b7d5369003628367">
-    <img src="https://img.shields.io/badge/CodinGame-Profile-2C7BE5?style=for-the-badge&logo=codingame&logoColor=white" alt="CodinGame profile" />
-  </a>
-</p>
+## GitHub overview
 
-<p align="center">
-  I enjoy solving algorithmic problems, strengthening my data structures knowledge, and sharpening my low-level thinking through coding challenges.
-</p>
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=sboukhel&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sboukhel&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages on GitHub" />
+</div>
 
-<hr />
-
-<h2 align="center">🔗 Connect</h2>
+## Connect
 
 <p align="center">
   <a href="https://github.com/sboukhel">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-sboukhel-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:contact.sbf3737@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://linkedin.com/in/sboukhel">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/certus_sec">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="https://discord.com/users/sabir0994">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  <a href="https://ma.linkedin.com/in/sboukhel">
+    <img src="https://img.shields.io/badge/LinkedIn-Sabir_Boukhelyf-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
-<hr />
+<div align="center">
+  <img
+    width="96%"
+    src="https://readme-stats-theta-sepia.vercel.app/api/snake?username=sboukhel&theme=github-dark"
+    alt="GitHub Contribution Snake Animation"
+  />
+</div>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=100&section=footer" alt="Footer" />
-</p>
+<div align="center">
+  <sub>Build with curiosity. Learn by doing. Improve continuously.</sub>
+</div>
