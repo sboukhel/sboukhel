@@ -91,9 +91,9 @@ I use coding challenges as a way to practise problem decomposition, algorithmic 
 
 <div align="center">
   <img
-    width="96%"
-    src="https://readme-stats-theta-sepia.vercel.app/api/snake?username=sboukhel&theme=github-dark"
-    alt="GitHub Contribution Snake Animation"
+    src="https://raw.githubusercontent.com/sboukhel/sboukhel/main/assets/snake.svg"
+    width="100%"
+    alt="GitHub Contribution Snake"
   />
 </div>
 
