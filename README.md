@@ -91,7 +91,7 @@ I use coding challenges as a way to practise problem decomposition, algorithmic 
 
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/sboukhel/sboukhel/main/assets/snake.svg"
+    src="https://raw.githubusercontent.com/sboukhel/sboukhel/main/assets/snake.gif"
     width="100%"
     alt="GitHub Contribution Snake"
   />
