@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="assets/sboukhel_signal_switch.gif"
+    src="assets/banner.svg"
     width="100%"
     alt="SBOUKHEL Animated Banner"
   />
