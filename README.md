@@ -89,13 +89,16 @@ I use coding challenges as a way to practise problem decomposition, algorithmic 
 ---
 
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/sboukhel/sboukhel/main/assets/snake.gif"
-    width="100%"
-    alt="GitHub Contribution Snake"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sboukhel/sboukhel/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sboukhel/sboukhel/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sboukhel/sboukhel/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sboukhel/sboukhel/output/github-snake.svg" />
+    <img alt="snake animation" src="https://raw.githubusercontent.com/sboukhel/sboukhel/output/github-snake-dark.svg"     width="100%" />
+  </picture>
 </div>
 
+---
 <div align="center">
   <sub>Build with curiosity. Learn by doing. Improve continuously.</sub>
 </div>
