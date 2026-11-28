@@ -71,23 +71,22 @@ I use coding challenges as a way to practise problem decomposition, algorithmic 
   I prefer practical understanding over collecting technology labels.
 </details>
 
-## GitHub overview
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=sboukhel&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sboukhel&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages on GitHub" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sboukhel&theme=tokyonight" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sboukhel&theme=tokyonight" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=sboukhel&theme=tokyonight&hide_border=true" />
+
 </div>
 
-## Connect
-
-<p align="center">
-  <a href="https://github.com/sboukhel">
-    <img src="https://img.shields.io/badge/GitHub-sboukhel-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://ma.linkedin.com/in/sboukhel">
-    <img src="https://img.shields.io/badge/LinkedIn-Sabir_Boukhelyf-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+---
 
 <div align="center">
   <img
