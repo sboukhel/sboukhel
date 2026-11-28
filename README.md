@@ -1,4 +1,14 @@
 <div align="center">
+  <img
+    src="assets/sboukhel_signal_switch.gif"
+    width="100%"
+    alt="SBOUKHEL Animated Banner"
+  />
+</div>
+
+---
+
+<div align="center">
 
   <h1>Sabir Boukhelyf</h1>
   <p><strong>Developer · Problem Solver · Continuous Learner</strong></p>
