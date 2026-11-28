@@ -37,10 +37,10 @@ I am keeping my direction open while exploring different areas of software and s
 ## Coding practice
 
 <div align="center">
-  <a href="https://leetcode.com/">
+  <a href="https://leetcode.com/sboukhel">
     <img src="https://img.shields.io/badge/LeetCode-Problem_Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
-  <a href="https://www.hackerrank.com/certificates/26f9a4f25714">
+  <a href="https://www.hackerrank.com/sboukhel">
     <img src="https://img.shields.io/badge/HackerRank-Certificate-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank certificate" />
   </a>
 </div>
