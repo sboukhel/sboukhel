@@ -37,7 +37,7 @@ I am keeping my direction open while exploring different areas of software and s
 ## Coding practice
 
 <div align="center">
-  <a href="https://leetcode.com/sboukhel">
+  <a href="https://leetcode.com/u/sboukhel">
     <img src="https://img.shields.io/badge/LeetCode-Problem_Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <a href="https://www.hackerrank.com/sboukhel">
